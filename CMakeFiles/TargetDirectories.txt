@@ -1,0 +1,6 @@
+C:/Users/yeeko/STM32CubeIDE/workspace_STM_VS/U031_T1/CMakeFiles/U031_T1.dir
+C:/Users/yeeko/STM32CubeIDE/workspace_STM_VS/U031_T1/CMakeFiles/edit_cache.dir
+C:/Users/yeeko/STM32CubeIDE/workspace_STM_VS/U031_T1/CMakeFiles/rebuild_cache.dir
+C:/Users/yeeko/STM32CubeIDE/workspace_STM_VS/U031_T1/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/Users/yeeko/STM32CubeIDE/workspace_STM_VS/U031_T1/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/Users/yeeko/STM32CubeIDE/workspace_STM_VS/U031_T1/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
